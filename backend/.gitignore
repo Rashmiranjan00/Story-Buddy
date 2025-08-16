@@ -1,0 +1,5 @@
+.vercel
+node_modules/
+.env
+.yarn/install-state.gz
+dist/
